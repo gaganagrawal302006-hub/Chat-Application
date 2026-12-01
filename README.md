@@ -19,14 +19,13 @@ A simple GUI-based client-server chat application built using Java Swing and Soc
 - Multithreading
 - BufferedReader and PrintWriter
 
-## Project Structure
-
-```text
-ChatApplication/
-├── Main.java
-├── Client.java
-└── Server.java
-```
+Chat-Application/
+├── src/
+│   ├── Main.java
+│   ├── Client.java
+│   └── Server.java
+├── .gitignore
+└── README.md
 
 ## Concepts Learned
 
